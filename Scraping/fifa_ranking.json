@@ -1,0 +1,162 @@
+[
+  {
+    "rango": 1,
+    "pais": "Spain",
+    "puntos": "1877.18",
+    "banderas": [
+      "https://upload.wikimedia.org/wikipedia/en/thumb/9/9a/Flag_of_Spain.svg/40px-Flag_of_Spain.svg.png"
+    ]
+  },
+  {
+    "rango": 2,
+    "pais": "Argentina",
+    "puntos": "1873.33",
+    "banderas": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/Flag_of_Argentina.svg/40px-Flag_of_Argentina.svg.png"
+    ]
+  },
+  {
+    "rango": 3,
+    "pais": "France",
+    "puntos": "1870",
+    "banderas": [
+      "https://upload.wikimedia.org/wikipedia/en/thumb/c/c3/Flag_of_France.svg/40px-Flag_of_France.svg.png"
+    ]
+  },
+  {
+    "rango": 4,
+    "pais": "England",
+    "puntos": "1834.12",
+    "banderas": [
+      "https://upload.wikimedia.org/wikipedia/en/thumb/b/be/Flag_of_England.svg/40px-Flag_of_England.svg.png"
+    ]
+  },
+  {
+    "rango": 5,
+    "pais": "Brazil",
+    "puntos": "1760.46",
+    "banderas": [
+      "https://upload.wikimedia.org/wikipedia/en/thumb/0/05/Flag_of_Brazil.svg/40px-Flag_of_Brazil.svg.png"
+    ]
+  },
+  {
+    "rango": 6,
+    "pais": "Portugal",
+    "puntos": "1760.38",
+    "banderas": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a8/Flag_of_Portugal_%28official%29.svg/40px-Flag_of_Portugal_%28official%29.svg.png"
+    ]
+  },
+  {
+    "rango": 7,
+    "pais": "Netherlands",
+    "puntos": "1756.27",
+    "banderas": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/2/20/Flag_of_the_Netherlands.svg/40px-Flag_of_the_Netherlands.svg.png"
+    ]
+  },
+  {
+    "rango": 8,
+    "pais": "Belgium",
+    "puntos": "1730.71",
+    "banderas": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/Flag_of_Belgium_%28civil%29.svg/40px-Flag_of_Belgium_%28civil%29.svg.png"
+    ]
+  },
+  {
+    "rango": 9,
+    "pais": "Germany",
+    "puntos": "1724.15",
+    "banderas": [
+      "https://upload.wikimedia.org/wikipedia/en/thumb/b/ba/Flag_of_Germany.svg/40px-Flag_of_Germany.svg.png"
+    ]
+  },
+  {
+    "rango": 10,
+    "pais": "Croatia",
+    "puntos": "1716.88",
+    "banderas": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/Flag_of_Croatia.svg/40px-Flag_of_Croatia.svg.png"
+    ]
+  },
+  {
+    "rango": 11,
+    "pais": "Morocco",
+    "puntos": "1713.12",
+    "banderas": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2c/Flag_of_Morocco.svg/40px-Flag_of_Morocco.svg.png"
+    ]
+  },
+  {
+    "rango": 12,
+    "pais": "Italy",
+    "puntos": "1702.06",
+    "banderas": [
+      "https://upload.wikimedia.org/wikipedia/en/thumb/0/03/Flag_of_Italy.svg/40px-Flag_of_Italy.svg.png"
+    ]
+  },
+  {
+    "rango": 13,
+    "pais": "Colombia",
+    "puntos": "1701.3",
+    "banderas": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/2/21/Flag_of_Colombia.svg/40px-Flag_of_Colombia.svg.png"
+    ]
+  },
+  {
+    "rango": 14,
+    "pais": "United States",
+    "puntos": "1681.88",
+    "banderas": [
+      "https://upload.wikimedia.org/wikipedia/en/thumb/a/a4/Flag_of_the_United_States.svg/40px-Flag_of_the_United_States.svg.png"
+    ]
+  },
+  {
+    "rango": 15,
+    "pais": "Mexico",
+    "puntos": "1675.75",
+    "banderas": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Flag_of_Mexico.svg/40px-Flag_of_Mexico.svg.png"
+    ]
+  },
+  {
+    "rango": 16,
+    "pais": "Uruguay",
+    "puntos": "1672.62",
+    "banderas": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fe/Flag_of_Uruguay.svg/40px-Flag_of_Uruguay.svg.png"
+    ]
+  },
+  {
+    "rango": 17,
+    "pais": "Switzerland",
+    "puntos": "1654.69",
+    "banderas": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/Flag_of_Switzerland_%28Pantone%29.svg/20px-Flag_of_Switzerland_%28Pantone%29.svg.png"
+    ]
+  },
+  {
+    "rango": 18,
+    "pais": "Japan",
+    "puntos": "1650.12",
+    "banderas": [
+      "https://upload.wikimedia.org/wikipedia/en/thumb/9/9e/Flag_of_Japan.svg/40px-Flag_of_Japan.svg.png"
+    ]
+  },
+  {
+    "rango": 19,
+    "pais": "Senegal",
+    "puntos": "1648.07",
+    "banderas": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/f/fd/Flag_of_Senegal.svg/40px-Flag_of_Senegal.svg.png"
+    ]
+  },
+  {
+    "rango": 20,
+    "pais": "Iran",
+    "puntos": "1617.02",
+    "banderas": [
+      "https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/Flag_of_Iran.svg/40px-Flag_of_Iran.svg.png"
+    ]
+  }
+]
